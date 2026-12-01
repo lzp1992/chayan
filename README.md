@@ -44,7 +44,7 @@
 
 | 版本 | 文件 | 大小 | SHA256 |
 | --- | --- | --- | --- |
-| [v0.2.13](https://github.com/lzp1992/chayan/releases/download/v0.2.13/chayan-v0.2.13-portable-20261201.zip) | `chayan-v0.2.13-portable-20261201.zip` | 226.2 MB | `14C3589EB76B1BB18F63452C31A5D43F4C891EBC2BBDA2056ABA11EA2AD58EC4` |
+| [v0.2.13](https://github.com/lzp1992/chayan/releases/download/v0.2.13/chayan-v0.2.13-portable-20261201.zip) | `chayan-v0.2.13-portable-20261201.zip` | 226.2 MB | `1BFEF3DAD63093EEC5FAA1CC0FC895A805B6BB94EDD85533B46A8AB04D3CED83` |
 
 想校验下载是否完整，在文件所在目录开 PowerShell：
 

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用手册
+    url: https://github.com/lzp1992/chayan#readme
+    about: 安装、登录、跑第一个任务、常见问题，先看这里
+  - name: 下载最新版
+    url: https://github.com/lzp1992/chayan/releases
+    about: 下载或升级到最新发行包
+  - name: 授权、续费、换机
+    url: https://github.com/lzp1992
+    about: 用你拿包时的联系方式直接联系，不要在这里公开发授权码

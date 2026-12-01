@@ -1,0 +1,66 @@
+name: 提交问题 / 建议
+description: 报告 bug、提新功能、说用不明白的地方
+title: "[反馈] "
+labels: ["反馈"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提之前先搜一下已有 issue，避免重复。
+        **不要贴**抖音账号密码、cookie、授权码、手机号、客户名单——issue 是公开的。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 反馈类型
+      options:
+        - 用不了 / 报错（bug）
+        - 功能不好用，希望改
+        - 想要一个新功能
+        - 文档写得不清楚
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 察言版本号
+      description: 压缩包文件名里的版本，例如 v0.2.12
+      placeholder: v0.2.12
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: 系统与 Chrome
+      description: Windows 版本 + Chrome 是否安装、版本号
+      placeholder: Win11 22631 / Chrome 131 已装
+    validations:
+      required: false
+  - type: textarea
+    id: what
+    attributes:
+      label: 现象描述
+      description: 点哪个按钮 → 期望什么 → 实际什么。越具体越好复现。
+      placeholder: |
+        1. 打开「自动评论引流」，选规则组 xxx
+        2. 点开始，期望开始跑任务
+        3. 实际：转圈两秒后停住，评论数一直是 0
+    validations:
+      required: true
+  - type: textarea
+    id: diag
+    attributes:
+      label: 报错原文 / 诊断信息
+      description: 界面上点「复制诊断信息」，把内容粘贴进来；有截图也可以直接拖进来。
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已经检查过这里没有账号密码、cookie、授权码、客户数据
+          required: true
+        - label: 我已经搜过已有 issue，没有重复
+          required: true

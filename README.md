@@ -40,7 +40,19 @@
 
 ### 第 1 步：下载并解压
 
-到 [Releases](https://github.com/lzp1992/chayan/releases) 下载最新版压缩包，解压到 D 盘或桌面，例如：
+到 [Releases](https://github.com/lzp1992/chayan/releases) 下载最新版压缩包：
+
+| 版本 | 文件 | 大小 | SHA256 |
+| --- | --- | --- | --- |
+| [v0.2.13](https://github.com/lzp1992/chayan/releases/download/v0.2.13/chayan-v0.2.13-portable-20261201.zip) | `chayan-v0.2.13-portable-20261201.zip` | 226.2 MB | `14C3589EB76B1BB18F63452C31A5D43F4C891EBC2BBDA2056ABA11EA2AD58EC4` |
+
+想校验下载是否完整，在文件所在目录开 PowerShell：
+
+```powershell
+Get-FileHash .\chayan-v0.2.13-portable-20261201.zip -Algorithm SHA256
+```
+
+解压到 D 盘或桌面，例如：
 
 ```
 D:\察言\

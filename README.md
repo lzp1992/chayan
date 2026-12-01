@@ -44,12 +44,12 @@
 
 | 版本 | 文件 | 大小 | SHA256 |
 | --- | --- | --- | --- |
-| [v0.2.13](https://github.com/lzp1992/chayan/releases/download/v0.2.13/chayan-v0.2.13-portable-20261201.zip) | `chayan-v0.2.13-portable-20261201.zip` | 226.2 MB | `1BFEF3DAD63093EEC5FAA1CC0FC895A805B6BB94EDD85533B46A8AB04D3CED83` |
+| [v0.2.14](https://github.com/lzp1992/chayan/releases/download/v0.2.14/chayan-v0.2.14-portable-20261201.zip) | `chayan-v0.2.14-portable-20261201.zip` | 226.2 MB | `8E40518D8A5AD17F6878F6362AC2785979E166E40B3768D74C69889BC8C706BF` |
 
 想校验下载是否完整，在文件所在目录开 PowerShell：
 
 ```powershell
-Get-FileHash .\chayan-v0.2.13-portable-20261201.zip -Algorithm SHA256
+Get-FileHash .\chayan-v0.2.14-portable-20261201.zip -Algorithm SHA256
 ```
 
 解压到 D 盘或桌面，例如：
@@ -162,6 +162,7 @@ A：删掉整个文件夹即可，绿色版不写注册表。想清干净再删 
 
 | 版本 | 日期 | 主要变化 |
 | --- | --- | --- |
+| v0.2.14 | 2026-12-01 | 新增 48 小时免费体验（免授权码可用全部功能，每日额度：评论 150 / 采集 50），到期弹窗引导激活或申请授权；旧机器授权失效不发放体验 |
 | v0.2.13 | 2026-12-01 | 「建议与反馈」入口改为指向本仓库 Issues；手册批处理名与示例路径同步 |
 | v0.2.12 | 2026-12-01 | 界面水印改版（背景淡纹、右下竖排、溯源微字） |
 | v0.2.11 | 2026-12-01 | 品牌更名「察言」，exe 改名 `chayan.exe`，换新图标 |

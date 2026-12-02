@@ -14,7 +14,9 @@
 下载 [Releases](https://github.com/lzp1992/chayan/releases) 最新版压缩包：
 | 版本 | 文件 | 大小 | SHA256 |
 | --- | --- | --- | --- |
-| [v0.2.15](https://github.com/lzp1992/chayan/releases/download/v0.2.15/chayan-v0.2.15-portable-20261201.zip) | chayan-v0.2.15-portable-20261201.zip | 226.2 MB | E3BC5CDD20370C51D35A7357EFFEA9248330FEDA8BE82D0875CDE71180E63D11 |
+| [v0.2.16](https://github.com/lzp1992/chayan/releases/download/v0.2.16/chayan-v0.2.16-portable-20261202.zip) | chayan-v0.2.16-portable-20261202.zip | 226.2 MB | C4069312FB578551807BD1F1C9EA302C72F12D78D1688CA240197BCAA1E9A084 |
+
+> 上一个版本 v0.2.15：[chayan-v0.2.15-portable-20261201.zip](https://github.com/lzp1992/chayan/releases/download/v0.2.15/chayan-v0.2.15-portable-20261201.zip)，SHA256 `E3BC5CDD20370C51D35A7357EFFEA9248330FEDA8BE82D0875CDE71180E63D11`
 
 下载并解压到 D 盘：
 ```bash
@@ -85,6 +87,7 @@ D:\察言
 ## 十、更新记录
 | 版本 | 日期 | 主要变化 |
 | --- | --- | --- |
+| v0.2.16 | 2026-12-02 | 修复 48 小时体验到期后遮罩面板里机器码显示成 `[object Object]` 的问题，现在直接显示本机机器码（形如 `CC9E-FF42-5E74-FFB0`），可点「复制机器码」发给作者；界面底部版本溯源微字升到 v0.2.16；功能与授权逻辑无变化 |
 | v0.2.15 | 2026-12-01 | 试用期与每日额度改由中转服务统一核销（任务开跑前申请、跑完按实际用量结算），换服务器不用客户重装；中转地址改为主备顺序兜底（连不上才切下一个）；激活窗口新增【扫码加作者微信】，扫码直接找作者；手册补「连不上授权服务器」「断网还能跑多久」两条问答 |
 | v0.2.14 | 2026-12-01 | 新增 48 小时免费体验（免授权码可用全部功能，每日额度：评论 150 / 采集 50），到期弹窗引导激活或申请授权；旧机器授权失效不发放体验 |
 | v0.2.13 | 2026-12-01 | 「建议与反馈」入口改为指向本仓库 Issues；手册批处理名与示例路径同步 |

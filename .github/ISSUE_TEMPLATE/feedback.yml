@@ -1,4 +1,4 @@
-name: 提交问题 / 建议
+﻿name: 提交问题 / 建议
 description: 报告 bug、提新功能、说用不明白的地方
 title: "[反馈] "
 labels: ["反馈"]
@@ -24,8 +24,8 @@ body:
     id: version
     attributes:
       label: 察言版本号
-      description: 压缩包文件名里的版本，例如 v0.2.12
-      placeholder: v0.2.12
+      description: 压缩包文件名里的版本，例如 v0.2.16
+      placeholder: v0.2.16
     validations:
       required: true
   - type: input

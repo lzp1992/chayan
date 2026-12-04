@@ -14,9 +14,9 @@
 下载 [Releases](https://github.com/lzp1992/chayan/releases) 最新版压缩包：
 | 版本 | 文件 | 大小 | SHA256 |
 | --- | --- | --- | --- |
-| [v0.2.17](https://github.com/lzp1992/chayan/releases/download/v0.2.17/chayan-v0.2.17-portable-20261202.zip) | chayan-v0.2.17-portable-20261202.zip | 230.4 MB | 73D9E4B63DD04B54E88D443DA848826B79934C1D4CA0BF0D432EFBD9DC3BB287 |
+| [v0.2.18](https://github.com/lzp1992/chayan/releases/download/v0.2.18/chayan-v0.2.18-portable-20261204.zip) | chayan-v0.2.18-portable-20261204.zip | 230.4 MB | 52C6CBDFE156EFA193502DEEB904D8F29A4B08F8B7F0A32A1AE258EEBCFBFA96 |
 
-> 上一个版本 v0.2.16：[chayan-v0.2.16-portable-20261202.zip](https://github.com/lzp1992/chayan/releases/download/v0.2.16/chayan-v0.2.16-portable-20261202.zip)，SHA256 `C4069312FB578551807BD1F1C9EA302C72F12D78D1688CA240197BCAA1E9A084`
+> 上一个版本 v0.2.17：[chayan-v0.2.17-portable-20261202.zip](https://github.com/lzp1992/chayan/releases/download/v0.2.17/chayan-v0.2.17-portable-20261202.zip)，SHA256 `73D9E4B63DD04B54E88D443DA848826B79934C1D4CA0BF0D432EFBD9DC3BB287`
 
 下载并解压到 D 盘：
 ```bash
@@ -87,6 +87,7 @@ D:\察言
 ## 十、更新记录
 | 版本 | 日期 | 主要变化 |
 | --- | --- | --- |
+| v0.2.18 | 2026-12-04 | 修掉「扫码登录后仍提示『当前未登录，请先登录抖音账号』」的卡死问题：登录判定改为直接看抖音登录 cookie `sessionid`，扫码成功 2 秒内自动进入下一步，不再干等 3 分钟；判定失败也不再清空已保存的登录态，重开软件不用重扫。浏览器启动补了兼容参数，Boot Camp、显卡驱动不全的机器上登录不再闪退。同步合入规则精细化：「AI 一句话生成规则组」按「父组粗筛 + 子组细分 + 多档回复」生成，二级回复按评论内容命中对应档位。授权与额度逻辑无变化 |
 | v0.2.17 | 2026-12-02 | 修客户机三处问题：评论运行日志不再显示 `undefined`；激活面板不再一直停在「获取中」，直接显示本机机器码，遮罩样式正常；新版「快速体验」提示消失后可从规则配置页找回。界面版本号改为动态读取，水印显示 `察言 · v0.2.17`；新手图文操作手册 v2.0（含 22 张截图）随包分发；功能与授权逻辑无变化 |
 | v0.2.16 | 2026-12-02 | 修复 48 小时体验到期后遮罩面板里机器码显示成 `[object Object]` 的问题，现在直接显示本机机器码（形如 `CC9E-FF42-5E74-FFB0`），可点「复制机器码」发给作者；界面底部版本溯源微字升到 v0.2.16；功能与授权逻辑无变化 |
 | v0.2.15 | 2026-12-01 | 试用期与每日额度改由中转服务统一核销（任务开跑前申请、跑完按实际用量结算），换服务器不用客户重装；中转地址改为主备顺序兜底（连不上才切下一个）；激活窗口新增【扫码加作者微信】，扫码直接找作者；手册补「连不上授权服务器」「断网还能跑多久」两条问答 |
